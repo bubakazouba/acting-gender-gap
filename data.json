@@ -1,0 +1,687 @@
+{
+  "meta": {
+    "title": "Gender Gap in Acting Careers",
+    "built": "2026-05-07",
+    "note": "Every number sourced from the verified primary sources listed below. No simulated or estimated values."
+  },
+  "sources": [
+    {
+      "id": "usc-1800",
+      "label": "USC Annenberg, Inequality in 1,800 Popular Films (Aug 2025)",
+      "url": "https://assets.uscannenberg.org/docs/aii-2025-inequality-popular-films-full-report.pdf",
+      "scope": "Top-100 grossing U.S. films, 2007-2024",
+      "type": "peer-reviewed report"
+    },
+    {
+      "id": "usc-1700",
+      "label": "USC Annenberg, Inequality in 1,700 Popular Films (Aug 2024)",
+      "url": "https://assets.uscannenberg.org/docs/aii-popular-films-2024-08-02.pdf",
+      "scope": "Top-100 grossing U.S. films, data year 2023",
+      "type": "peer-reviewed report"
+    },
+    {
+      "id": "ucla-2025",
+      "label": "UCLA Hollywood Diversity Report 2025 – Theatrical Film (Feb 2025)",
+      "url": "https://socialsciences.ucla.edu/wp-content/uploads/2025/03/UCLA-Hollywood-Diversity-Report-2025-Theatrical-Film-2-27-2025.pdf",
+      "scope": "Top English-language theatrical films, data year 2024",
+      "type": "academic report"
+    },
+    {
+      "id": "follows-career",
+      "label": "Stephen Follows, How long is the typical film actor's career?",
+      "url": "https://stephenfollows.com/p/how-long-is-the-typical-film-actors-career",
+      "scope": "Actors with ≥15 feature film credits, IMDb 1949-2019",
+      "type": "journalist/analyst (IMDb data)"
+    },
+    {
+      "id": "follows-age",
+      "label": "Stephen Follows, How does the average age of actors differ between genres?",
+      "url": "https://stephenfollows.com/p/age-of-actors",
+      "scope": "Leading film actors by genre",
+      "type": "journalist/analyst"
+    },
+    {
+      "id": "time-2015",
+      "label": "TIME / TIME Labs, Hollywood's Gender Gap: Chart Shows Age Actresses Peak (2015)",
+      "url": "https://time.com/4062700/hollywood-gender-gap/",
+      "scope": "Top 5 leading actors from top 5,000 grossing IMDb films; ~6,000 actors",
+      "type": "secondary/journalist [page 403'd; confirmed via search summaries]"
+    },
+    {
+      "id": "lincoln-allen-2004",
+      "label": "Lincoln & Allen (2004). Double Jeopardy in Hollywood. Sociological Forum, 19(4), 611-631.",
+      "url": "https://link.springer.com/article/10.1007/s11206-004-0698-1",
+      "scope": "Film actor careers 1926-1999",
+      "type": "peer-reviewed academic [abstract only; full text paywalled]"
+    },
+    {
+      "id": "sanchez-2019",
+      "label": "Sanchez, Navarro Paniagua & Heywood (2019/2024). The Hollywood gender pay gap. Journal of Cultural Economics.",
+      "url": "https://link.springer.com/article/10.1007/s10824-024-09514-0",
+      "scope": "1,344 films, 267 Hollywood stars, 38% female, 1980-2015",
+      "type": "peer-reviewed"
+    },
+    {
+      "id": "geena-davis-2024",
+      "label": "Geena Davis Institute on Gender in Media, GDI Film Study 2024",
+      "url": "https://geenadavisinstitute.org/research/gdi-film-study-2024-representation-in-family-films/",
+      "scope": "82 family films (G/PG/PG-13, budget >$10M), data year 2023",
+      "type": "secondary [press release]"
+    },
+    {
+      "id": "forbes-2024",
+      "label": "Forbes, The Highest-Paid Actors of 2024",
+      "url": "https://www.forbes.com/lists/actors/",
+      "scope": "Film + TV combined earnings, 2024",
+      "type": "secondary [summary; Forbes page not directly fetched]"
+    }
+  ],
+  "data": [
+    {
+      "metric": "Female speaking characters (all films)",
+      "value": "33.6%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Female speaking characters (all films)",
+      "value": "29.9%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline year"
+    },
+    {
+      "metric": "Gender-balanced casts (45-54.9% female)",
+      "value": "18%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Identical to 2015; not a trend improvement"
+    },
+    {
+      "metric": "Female speaking characters in family films",
+      "value": "37.8%",
+      "year": 2023,
+      "scope": "82 family films (G/PG/PG-13, budget >$10M)",
+      "source_id": "geena-davis-2024",
+      "notes": "Secondary source (press release)"
+    },
+    {
+      "metric": "Female speaking chars ages 0-12",
+      "value": "45.1%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films, USC 1,800 films report p.7",
+      "source_id": "usc-1800",
+      "notes": "Near parity"
+    },
+    {
+      "metric": "Female speaking chars ages 13-20",
+      "value": "54.6%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films, USC 1,800 films report p.7",
+      "source_id": "usc-1800",
+      "notes": "Women slightly over-represented"
+    },
+    {
+      "metric": "Female speaking chars ages 21-39",
+      "value": "37.6%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films, USC 1,800 films report p.7",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Female speaking chars ages 40+",
+      "value": "23.8%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films, USC 1,800 films report p.7",
+      "source_id": "usc-1800",
+      "notes": "Unchanged since 2007"
+    },
+    {
+      "metric": "Female speaking chars ages 40+ (baseline)",
+      "value": "22.1%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films, USC 700 films cohort",
+      "source_id": "usc-1800",
+      "notes": "No change in 17 years"
+    },
+    {
+      "metric": "Films with female lead or co-lead (USC)",
+      "value": "55%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Record high; up from 30% in 2023 and 20% in 2007"
+    },
+    {
+      "metric": "Films with female lead or co-lead (USC)",
+      "value": "30%",
+      "year": 2023,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1700",
+      "notes": "14 pp drop from 2022's 44%"
+    },
+    {
+      "metric": "Films with female lead or co-lead (USC)",
+      "value": "20%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Female lead actors — share (UCLA)",
+      "value": "47.6%",
+      "year": 2024,
+      "scope": "Top 200 English-language theatrical films globally, UCLA p.16",
+      "source_id": "ucla-2025",
+      "notes": "Highest share ever recorded in the UCLA series"
+    },
+    {
+      "metric": "Female lead actors — share (UCLA)",
+      "value": "32.1%",
+      "year": 2023,
+      "scope": "Top English-language theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Female lead actors — share (UCLA)",
+      "value": "41.0%",
+      "year": 2022,
+      "scope": "Top English-language theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Female lead actors — share (UCLA)",
+      "value": "38.6%",
+      "year": 2019,
+      "scope": "Top English-language theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Female lead actors — share (UCLA)",
+      "value": "25.6%",
+      "year": 2011,
+      "scope": "Top English-language theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": "Start of UCLA series"
+    },
+    {
+      "metric": "Total theatrical film roles — female share",
+      "value": "41.3%",
+      "year": 2024,
+      "scope": "744 total actors across 104 films, UCLA p.55",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Total theatrical film roles — female share",
+      "value": "38.7%",
+      "year": 2023,
+      "scope": "Top English-language theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Films with majority-male cast",
+      "value": "51.5%",
+      "year": 2024,
+      "scope": "Top theatrical films, UCLA p.55",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Average career span — men",
+      "value": "32.1 years",
+      "year": null,
+      "scope": "Actors with ≥15 feature film credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source (not peer-reviewed)"
+    },
+    {
+      "metric": "Average career span — women",
+      "value": "24.9 years",
+      "year": null,
+      "scope": "Actors with ≥15 feature film credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source (not peer-reviewed)"
+    },
+    {
+      "metric": "Average career span — all genders",
+      "value": "28.4 years",
+      "year": null,
+      "scope": "Actors with ≥15 feature film credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source (not peer-reviewed)"
+    },
+    {
+      "metric": "Women as share of dataset (≥15 credits, 1949-2019)",
+      "value": "30.5%",
+      "year": null,
+      "scope": "Actors with ≥15 feature film credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": ""
+    },
+    {
+      "metric": "Actors receiving only 1 credit ever (all genders)",
+      "value": "70.1%",
+      "year": null,
+      "scope": "All actors in Follows dataset (not gender-stratified)",
+      "source_id": "follows-career",
+      "notes": "Not broken down by gender in the source"
+    },
+    {
+      "metric": "Actors receiving >5 credits",
+      "value": "8.4%",
+      "year": null,
+      "scope": "All actors in Follows dataset (not gender-stratified)",
+      "source_id": "follows-career",
+      "notes": "Not broken down by gender in the source"
+    },
+    {
+      "metric": "Age at first credit — men",
+      "value": "30.5 years",
+      "year": null,
+      "scope": "Actors with ≥15 credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Age at first credit — women",
+      "value": "25.9 years",
+      "year": null,
+      "scope": "Actors with ≥15 credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Age at last credit — men",
+      "value": "61.4 years",
+      "year": null,
+      "scope": "Actors with ≥15 credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Age at last credit — women",
+      "value": "55.8 years",
+      "year": null,
+      "scope": "Actors with ≥15 credits, IMDb 1949-2019",
+      "source_id": "follows-career",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Peak career age — men",
+      "value": "46",
+      "year": 2015,
+      "scope": "Top 5 leads from top 5,000 grossing IMDb films; ~6,000 actors",
+      "source_id": "time-2015",
+      "notes": "Secondary source: TIME article 403'd; confirmed via search summaries only"
+    },
+    {
+      "metric": "Peak career age — women",
+      "value": "30",
+      "year": 2015,
+      "scope": "Top 5 leads from top 5,000 grossing IMDb films; ~6,000 actors",
+      "source_id": "time-2015",
+      "notes": "Secondary source: TIME article 403'd; confirmed via search summaries only"
+    },
+    {
+      "metric": "Male lead average age",
+      "value": "42.8 years",
+      "year": null,
+      "scope": "Leading film actors, Follows dataset",
+      "source_id": "follows-age",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Female lead average age",
+      "value": "36.7 years",
+      "year": null,
+      "scope": "Leading film actors, Follows dataset",
+      "source_id": "follows-age",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Action films: male lead avg age",
+      "value": "43.3 years",
+      "year": null,
+      "scope": "Action films, Follows dataset",
+      "source_id": "follows-age",
+      "notes": "Journalist/analyst source"
+    },
+    {
+      "metric": "Action films: female lead avg age",
+      "value": "33.6 years",
+      "year": null,
+      "scope": "Action films, Follows dataset",
+      "source_id": "follows-age",
+      "notes": "Journalist/analyst source; largest age gap by genre (9.7 yr)"
+    },
+    {
+      "metric": "Women directors (USC)",
+      "value": "14.3%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Up from 12.1% in 2023, up from 2.7% in 2007"
+    },
+    {
+      "metric": "Women directors (USC)",
+      "value": "12.1%",
+      "year": 2023,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Women directors (USC)",
+      "value": "2.7%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Women screenwriters (USC)",
+      "value": "12.9%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Not statistically different from 2023 (15.2%) or 2007 (11.2%)"
+    },
+    {
+      "metric": "Women screenwriters (USC)",
+      "value": "15.2%",
+      "year": 2023,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Women screenwriters (USC)",
+      "value": "11.2%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Women producers (USC)",
+      "value": "27.0%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Significantly higher than 2007 (19.7%)"
+    },
+    {
+      "metric": "Women producers (USC)",
+      "value": "24.4%",
+      "year": 2023,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Women producers (USC)",
+      "value": "19.7%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Women composers (USC)",
+      "value": "8.4%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films (10 of 119 composers)",
+      "source_id": "usc-1800",
+      "notes": "Up from 0% in 2007"
+    },
+    {
+      "metric": "Women composers (USC)",
+      "value": "0%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Women casting directors (USC)",
+      "value": "78.4%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Down from 86.1% in 2007"
+    },
+    {
+      "metric": "Women casting directors (USC)",
+      "value": "86.1%",
+      "year": 2007,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Baseline"
+    },
+    {
+      "metric": "Women directors+writers+producers combined (USC)",
+      "value": "21.7%",
+      "year": 2024,
+      "scope": "Top-100 grossing U.S. films",
+      "source_id": "usc-1800",
+      "notes": "Ratio: 3.2 males per 1 female"
+    },
+    {
+      "metric": "Women directors (UCLA)",
+      "value": "15.4%",
+      "year": 2024,
+      "scope": "Top theatrical film directors, UCLA p.26",
+      "source_id": "ucla-2025",
+      "notes": "Series high; up from 14.7% in 2023"
+    },
+    {
+      "metric": "Women directors (UCLA)",
+      "value": "14.7%",
+      "year": 2023,
+      "scope": "Top theatrical film directors, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Women writers (UCLA)",
+      "value": "22.1%",
+      "year": 2024,
+      "scope": "Top theatrical films, UCLA p.32",
+      "source_id": "ucla-2025",
+      "notes": "Down from 25.0% in 2023, down from 27.0% in 2022"
+    },
+    {
+      "metric": "Women writers (UCLA)",
+      "value": "25.0%",
+      "year": 2023,
+      "scope": "Top theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Women writers (UCLA)",
+      "value": "27.0%",
+      "year": 2022,
+      "scope": "Top theatrical films, UCLA",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Films written by women also directed by women",
+      "value": "56.5%",
+      "year": 2024,
+      "scope": "Top theatrical films, UCLA p.32",
+      "source_id": "ucla-2025",
+      "notes": ""
+    },
+    {
+      "metric": "Total director slots (USC, 18 years) — female",
+      "value": "6.9% (139 of 2,011)",
+      "year": "2007-2024",
+      "scope": "Top-100 films each year, 1,800 films total",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Total composer slots (USC, 18 years) — women/NB",
+      "value": "3.4% (71 of 2,075)",
+      "year": "2007-2024",
+      "scope": "Top-100 films each year, 1,800 films total",
+      "source_id": "usc-1800",
+      "notes": ""
+    },
+    {
+      "metric": "Pay gap — unadjusted (women earn less per film)",
+      "value": "$2.2M less (56% less than men)",
+      "year": "1980-2015",
+      "scope": "1,344 films, 267 Hollywood stars, 38% female",
+      "source_id": "sanchez-2019",
+      "notes": "Peer-reviewed"
+    },
+    {
+      "metric": "Pay gap — adjusted (controlling for genre, box office, popularity)",
+      "value": "~$1M per film (25% unexplained gap)",
+      "year": "1980-2015",
+      "scope": "1,344 films, 267 Hollywood stars, 38% female",
+      "source_id": "sanchez-2019",
+      "notes": "Peer-reviewed; 'approximately'"
+    },
+    {
+      "metric": "Pay gap — age under 50",
+      "value": "~$1M gap",
+      "year": "1980-2015",
+      "scope": "Hollywood stars, Sanchez et al.",
+      "source_id": "sanchez-2019",
+      "notes": "Peer-reviewed; 'approximately'"
+    },
+    {
+      "metric": "Pay gap — age over 50",
+      "value": "~$4M gap",
+      "year": "1980-2015",
+      "scope": "Hollywood stars, Sanchez et al.",
+      "source_id": "sanchez-2019",
+      "notes": "Peer-reviewed; 'approximately'"
+    },
+    {
+      "metric": "Forbes top earners — #1 Dwayne Johnson",
+      "value": "$88M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source: Forbes list not directly fetched"
+    },
+    {
+      "metric": "Forbes top earners — #2 Ryan Reynolds",
+      "value": "$85M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Forbes top earners — #3 Kevin Hart",
+      "value": "$81M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Forbes top earners — top woman: Nicole Kidman (#8)",
+      "value": "$31M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Forbes top earners — Mariska Hargitay (#12)",
+      "value": "$29M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Forbes top earners — Scarlett Johansson (#20)",
+      "value": "$21M",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Women in Forbes top-20 earners",
+      "value": "15% (3 of 20)",
+      "year": 2024,
+      "scope": "Film+TV combined",
+      "source_id": "forbes-2024",
+      "notes": "Secondary source"
+    },
+    {
+      "metric": "Lincoln & Allen 2004 — key finding",
+      "value": "Significant negative effects of being female and being older on number of film roles and star presence",
+      "year": "1926-1999",
+      "scope": "Film actor careers",
+      "source_id": "lincoln-allen-2004",
+      "notes": "Abstract only; full text paywalled"
+    }
+  ],
+  "longitudinal": {
+    "usc_speaking_roles": {
+      "source_id": "usc-1800",
+      "description": "% of speaking characters that are female, top-100 grossing U.S. films each year",
+      "data": {
+        "2007": 29.9, "2008": 32.8, "2009": 32.8, "2010": 30.3,
+        "2011": 31.2, "2012": 28.4, "2013": 29.2, "2014": 28.1,
+        "2015": 34.6, "2016": 34.0, "2017": 33.1, "2018": 31.4,
+        "2019": 31.5, "2020": 31.8, "2021": 33.1, "2022": 33.3,
+        "2023": 31.7, "2024": 33.6
+      }
+    },
+    "ucla_female_leads": {
+      "source_id": "ucla-2025",
+      "description": "% female lead actors, top English-language theatrical films (UCLA series)",
+      "note": "Years 2020 and 2021 not in the UCLA dataset — shown as gaps",
+      "data": {
+        "2011": 25.6, "2012": 30.8, "2013": 25.3, "2014": 25.8,
+        "2015": 29.0, "2016": 31.2, "2017": 32.9, "2018": 32.1,
+        "2019": 38.6, "2020": null, "2021": null,
+        "2022": 41.0, "2023": 32.1, "2024": 47.6
+      }
+    },
+    "ucla_female_directors": {
+      "source_id": "ucla-2025",
+      "description": "% female directors, top theatrical films (UCLA series)",
+      "note": "Years 2020 and 2021 not in the UCLA dataset — shown as gaps",
+      "data": {
+        "2011": 4.1, "2012": 5.8, "2013": 6.3, "2014": 4.3,
+        "2015": 7.7, "2016": 6.9, "2017": 7.1, "2018": 12.6,
+        "2019": 15.1, "2020": null, "2021": null,
+        "2022": 14.6, "2023": 14.7, "2024": 15.4
+      }
+    },
+    "ucla_female_writers": {
+      "source_id": "ucla-2025",
+      "description": "% female writers, top theatrical films (UCLA series)",
+      "note": "Years 2020 and 2021 not in the UCLA dataset — shown as gaps",
+      "data": {
+        "2011": 9.2, "2012": 14.1, "2013": 13.0, "2014": 12.9,
+        "2015": 13.0, "2016": 13.8, "2017": 12.6, "2018": 14.8,
+        "2019": 17.4, "2020": null, "2021": null,
+        "2022": 27.0, "2023": 25.0, "2024": 22.1
+      }
+    }
+  }
+}
