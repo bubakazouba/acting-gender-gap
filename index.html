@@ -245,7 +245,7 @@
 <header>
   <div class="container">
     <h1>Gender Gap in Acting Careers</h1>
-    <div class="header-meta">Last updated: 2026-05-07 &nbsp;|&nbsp; Data sourced from public reports only</div>
+    <div class="header-meta">Last updated: 2026-05-05 &nbsp;|&nbsp; Data sourced from public reports only</div>
     <div class="provenance">
       All figures sourced from published reports &mdash; every number links to its primary source. No simulated, estimated, or interpolated values. Source flags (secondary, unverified, abstract-only) are shown inline.
     </div>
@@ -386,6 +386,52 @@
   </div>
 
   <!-- ────────────────────────────────────────── -->
+  <h2>Age Distribution of Speaking Characters, by Gender (Lauzen / SDSU)</h2>
+
+  <div class="method-note">
+    Dr. Martha M. Lauzen, Center for the Study of Women in Television &amp; Film, San Diego State University.
+    "It's a Man's (Celluloid) World" — 23rd edition (data year 2024) and 22nd edition (data year 2023).
+    Scope: top-100 domestic grossing U.S. films per year, all speaking characters (n &gt; 2,000 per year).
+    <strong>Metric: % of all female (or male) speaking characters that fall within each decade age band.</strong>
+    This is a different metric from the USC chart above (which shows % female <em>within</em> each age bucket).
+    Both charts are from primary sources and are shown separately — not merged.
+    <a href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/02/2024-Its-a-Mans-World-Report.pdf" target="_blank">2024 PDF</a> &middot;
+    <a href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2024/02/2023-Its-a-Mans-Celluloid-World-Report.pdf" target="_blank">2023 PDF</a>
+  </div>
+
+  <div class="disagree-box">
+    <strong style="color:var(--yellow)">Key finding (2024):</strong>
+    Female characters collapse from 35% in their 30s to only 16% in their 40s.
+    Male characters <em>increase</em> from 25% (30s) to 31% (40s).
+    Only 5% of female characters are 60+, vs. 9% of male characters.
+  </div>
+
+  <div class="charts-grid single" style="grid-template-columns: 1fr;">
+    <div class="chart-card">
+      <div class="chart-title">Age Distribution of Speaking Characters by Gender — Lauzen 2024 &amp; 2023 (SDSU)</div>
+      <div class="chart-sub">
+        % of all female (or male) speaking characters in each decade age band. Data year 2024 (solid) vs. 2023 (hatched).
+        Lauzen, "It's a Man's (Celluloid) World," SDSU Center for the Study of Women in Television &amp; Film.
+        <a href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/02/2024-Its-a-Mans-World-Report.pdf" target="_blank">2024 PDF (p.8)</a> &middot;
+        <a href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2024/02/2023-Its-a-Mans-Celluloid-World-Report.pdf" target="_blank">2023 PDF (p.7)</a>
+      </div>
+      <div class="chart-wrap"><canvas id="chartLauzenAge" height="140"></canvas></div>
+    </div>
+  </div>
+
+  <div class="charts-grid single" style="grid-template-columns: 1fr; max-width: 720px;">
+    <div class="chart-card">
+      <div class="chart-title">% of Female Speaking Characters in Their 40s — 2014 to 2024 (Lauzen / SDSU)</div>
+      <div class="chart-sub">
+        Verbatim from Lauzen Figure 8 (2024 report, p.9). One-decade cohort tracked across 11 years.
+        This is the only multi-year finer-than-4-bucket age series found in any public primary source.
+        <a href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/02/2024-Its-a-Mans-World-Report.pdf" target="_blank">Source PDF (p.9)</a>
+      </div>
+      <div class="chart-wrap"><canvas id="chartLauzen40s" height="110"></canvas></div>
+    </div>
+  </div>
+
+  <!-- ────────────────────────────────────────── -->
   <h2>Career Length &amp; Age (Stephen Follows)</h2>
 
   <div class="method-note">
@@ -473,12 +519,12 @@
   <h2>Known Gaps (Data Not Found in Any Primary Source)</h2>
 
   <div class="unknowns-box">
+    <p><strong>% female within each age decade (cross-source)</strong> &mdash; No public report publishes "% of 40-something speaking characters who are female" at decade or finer resolution. USC Annenberg uses only 4 coarse buckets (0-12, 13-20, 21-39, 40+). Lauzen/SDSU publishes within-gender distributions (% of all female chars in each decade) — a related but different metric. No published study bridges both: within-age-bucket female share at decade resolution. The two series cannot be algebraically combined without knowing total character counts per age bucket, which are not published.</p>
     <p><strong>AUC of career productivity by gender</strong> &mdash; No published peer-reviewed study computes this directly. The career-length gap (Follows) implies women accumulate fewer credits, but no paper reports a single AUC number. Any prior figure would be derived or simulated.</p>
     <p><strong>Lorenz / Gini coefficient of role concentration by gender</strong> &mdash; Not found in any primary source. The 70.1% "one-credit" statistic (Follows) is not broken down by gender.</p>
     <p><strong>SAG-AFTRA gender breakdown of union membership (recent)</strong> &mdash; The SAG-AFTRA casting-data page returned 403; no recent verified figure retrieved.</p>
     <p><strong>Year-by-year earnings by gender</strong> &mdash; Sanchez et al. covers 1980-2015 as one pooled sample; no longitudinal pay series found.</p>
     <p><strong>Lincoln &amp; Allen 2004 specific tables</strong> &mdash; Full text paywalled; only abstract-level findings retrieved.</p>
-    <p>Source doc: <code>acting_gender_numbers_2026-05-07.md</code> section "Open gaps".</p>
   </div>
 
   <!-- ────────────────────────────────────────── -->
@@ -508,6 +554,8 @@ const SOURCES = [
   { id: "geena-2024",     label: "Geena Davis Institute, GDI Film Study 2024",                        url: "https://geenadavisinstitute.org/research/gdi-film-study-2024-representation-in-family-films/",       scope: "82 family films (G/PG/PG-13, budget >$10M), data year 2023",                   type: "secondary (press release)" },
   { id: "forbes-2024",    label: "Forbes, The Highest-Paid Actors of 2024",                           url: "https://www.forbes.com/lists/actors/",                                                                scope: "Film+TV combined earnings, 2024",                                                type: "secondary [summary; Forbes page not directly fetched]" },
   { id: "fleck-2012",     label: "Fleck & Hanssen (2012), via University of Victoria academic community site (secondary)",  url: "",                                                                             scope: "Historical lead ages by gender",                                                 type: "secondary [not primary-fetched]" },
+  { id: "lauzen-2024",   label: "Lauzen (2025). It's a Man's (Celluloid) World: Portrayals of Female Characters in the Top Grossing U.S. Films of 2024. SDSU Center for the Study of Women in Television & Film.", url: "https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/02/2024-Its-a-Mans-World-Report.pdf", scope: "Top-100 domestic grossing U.S. films, data year 2024, n>2,000 speaking characters", type: "academic report" },
+  { id: "lauzen-2023",   label: "Lauzen (2024). It's a Man's (Celluloid) World: Portrayals of Female Characters in the Top Grossing U.S. Films of 2023. SDSU Center for the Study of Women in Television & Film.", url: "https://womenintvfilm.sdsu.edu/wp-content/uploads/2024/02/2023-Its-a-Mans-Celluloid-World-Report.pdf", scope: "Top-100 domestic grossing U.S. films, data year 2023, n>2,200 speaking characters", type: "academic report" },
 ];
 
 const ROWS = [
@@ -540,6 +588,44 @@ const ROWS = [
   { metric:"Female speaking chars ages 21-39", value:"37.6%", year:"2024", scope:"USC 1,800 films report p.7", notes:"", source_id:"usc-1800" },
   { metric:"Female speaking chars ages 40+", value:"23.8%", year:"2024", scope:"USC 1,800 films report p.7", notes:"Unchanged since 2007 (was 22.1%)", source_id:"usc-1800" },
   { metric:"Female speaking chars ages 40+ (baseline)", value:"22.1%", year:"2007", scope:"USC 700 films cohort", notes:"No statistically significant change in 17 years", source_id:"usc-1800" },
+  // Lauzen age distribution (% of female/male speaking chars in each decade)
+  { metric:"Female speaking chars — share under 20 (Lauzen)", value:"16% (15.5%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"% of all female speaking characters who are under 20. Different metric from USC chart.", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars — share in 20s (Lauzen)", value:"23% (23.2%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars — share in 30s (Lauzen)", value:"35% (35.2%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars — share in 40s (Lauzen)", value:"16% (15.5%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"Precipitous drop from 35% in 30s to 16% in 40s", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars — share in 50s (Lauzen)", value:"6% (6.1%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars — share 60+ (Lauzen)", value:"5% (4.6%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"vs. 9% for male characters", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share under 20 (Lauzen)", value:"8% (8.1%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share in 20s (Lauzen)", value:"11% (11.4%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share in 30s (Lauzen)", value:"25% (24.8%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share in 40s (Lauzen)", value:"31% (31.3%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"Increases from 30s to 40s, opposite of female pattern", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share in 50s (Lauzen)", value:"16% (15.6%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  { metric:"Male speaking chars — share 60+ (Lauzen)", value:"9% (8.9%)", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen p.8", notes:"", source_id:"lauzen-2024" },
+  // Lauzen 2023 age distribution
+  { metric:"Female speaking chars — share under 20 (Lauzen)", value:"17%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Female speaking chars — share in 20s (Lauzen)", value:"22%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Female speaking chars — share in 30s (Lauzen)", value:"33%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Female speaking chars — share in 40s (Lauzen)", value:"15%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"Drop from 33% in 30s to 15% in 40s", source_id:"lauzen-2023" },
+  { metric:"Female speaking chars — share in 50s (Lauzen)", value:"6%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Female speaking chars — share 60+ (Lauzen)", value:"7%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"vs. 9% for male characters", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share under 20 (Lauzen)", value:"10%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share in 20s (Lauzen)", value:"10%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share in 30s (Lauzen)", value:"28%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share in 40s (Lauzen)", value:"28%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share in 50s (Lauzen)", value:"15%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  { metric:"Male speaking chars — share 60+ (Lauzen)", value:"9%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2023 p.7", notes:"", source_id:"lauzen-2023" },
+  // Lauzen Figure 8: % of female speaking chars in 40s, 2014-2024
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"17%", year:"2014", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"Verbatim from Figure 8 longitudinal series", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"20%", year:"2015", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"20%", year:"2016", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"16%", year:"2017", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"16%", year:"2018", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"16%", year:"2019", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"16%", year:"2020", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"18%", year:"2021", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"14%", year:"2022", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"15%", year:"2023", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
+  { metric:"Female speaking chars in 40s (Lauzen Fig.8)", value:"16%", year:"2024", scope:"Top-100 grossing U.S. films, Lauzen 2024 Fig.8 p.9", notes:"", source_id:"lauzen-2024" },
   // Leads
   { metric:"Films with female lead or co-lead (USC)", value:"55%", year:"2024", scope:"Top-100 grossing U.S. films", notes:"Record high; up from 30% in 2023 and 20% in 2007", source_id:"usc-1800" },
   { metric:"Films with female lead or co-lead (USC)", value:"30%", year:"2023", scope:"Top-100 grossing U.S. films", notes:"14 pp drop from 2022's 44%", source_id:"usc-1700" },
@@ -904,6 +990,131 @@ const ORANGE = '#ffa657';
       scales: {
         x: { min: 0, max: 70, ticks: { callback: v => v + '%' }, grid: { color: '#21262d' } },
         y: { grid: { color: '#21262d' } }
+      }
+    }
+  });
+}
+
+// ─── Chart 4b: Lauzen age distribution 2024 & 2023 ─────────
+{
+  // Metric: % of all female (or male) speaking characters in each decade
+  // Source: Lauzen 2024 p.8 (Fig.7) and Lauzen 2023 p.7 (Fig.7)
+  const ageBands = ['Under 20', '20s', '30s', '40s', '50s', '60+'];
+
+  // 2024 data (precise values from p.8 parenthetical figures)
+  const f2024 = [15.5, 23.2, 35.2, 15.5, 6.1, 4.6];
+  const m2024 = [8.1, 11.4, 24.8, 31.3, 15.6, 8.9];
+
+  // 2023 data (rounded figures from p.7)
+  const f2023 = [17, 22, 33, 15, 6, 7];
+  const m2023 = [10, 10, 28, 28, 15, 9];
+
+  new Chart(document.getElementById('chartLauzenAge'), {
+    type: 'bar',
+    data: {
+      labels: ageBands,
+      datasets: [
+        {
+          label: 'Female — 2024',
+          data: f2024,
+          backgroundColor: RED + 'cc',
+          borderColor: RED,
+          borderWidth: 1,
+        },
+        {
+          label: 'Male — 2024',
+          data: m2024,
+          backgroundColor: ACCENT + 'cc',
+          borderColor: ACCENT,
+          borderWidth: 1,
+        },
+        {
+          label: 'Female — 2023',
+          data: f2023,
+          backgroundColor: RED + '44',
+          borderColor: RED,
+          borderWidth: 1,
+          borderDash: [4, 4],
+        },
+        {
+          label: 'Male — 2023',
+          data: m2023,
+          backgroundColor: ACCENT + '44',
+          borderColor: ACCENT,
+          borderWidth: 1,
+          borderDash: [4, 4],
+        },
+      ]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { labels: { color: '#c9d1d9' } },
+        tooltip: {
+          callbacks: {
+            label: ctx => `${ctx.dataset.label}: ${ctx.parsed.y}% of all ${ctx.dataset.label.startsWith('Female') ? 'female' : 'male'} speaking chars`,
+            afterLabel: ctx => {
+              const yr = ctx.dataset.label.includes('2024') ? '2024 PDF p.8' : '2023 PDF p.7';
+              return `Lauzen, "It's a Man's (Celluloid) World," SDSU — ${yr}`;
+            }
+          }
+        }
+      },
+      scales: {
+        y: {
+          min: 0, max: 42,
+          ticks: { callback: v => v + '%' },
+          grid: { color: '#21262d' },
+          title: { display: true, text: '% of within-gender speaking characters' }
+        },
+        x: { grid: { color: '#21262d' } }
+      }
+    }
+  });
+}
+
+// ─── Chart 4c: Lauzen Fig.8 — female chars in 40s, 2014-2024
+{
+  // Verbatim from Lauzen 2024 report, Figure 8, p.9
+  const years = [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024];
+  const vals  = [17,   20,   20,   16,   16,   16,   16,   18,   14,   15,   16];
+  new Chart(document.getElementById('chartLauzen40s'), {
+    type: 'line',
+    data: {
+      labels: years,
+      datasets: [{
+        label: '% of female speaking characters in their 40s',
+        data: vals,
+        borderColor: YELLOW,
+        backgroundColor: YELLOW + '22',
+        borderWidth: 2,
+        pointBackgroundColor: YELLOW,
+        pointRadius: 5,
+        tension: 0.1,
+        fill: true,
+        spanGaps: false,
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            title: ctx => `Year: ${ctx[0].label}`,
+            label: ctx => `${ctx.parsed.y}% of all female speaking chars are in their 40s`,
+            afterLabel: () => 'Lauzen, "It\'s a Man\'s (Celluloid) World," SDSU — Fig.8 p.9'
+          }
+        }
+      },
+      scales: {
+        y: {
+          min: 0, max: 28,
+          ticks: { callback: v => v + '%' },
+          grid: { color: '#21262d' },
+          title: { display: true, text: '% of female chars in their 40s' }
+        },
+        x: { grid: { color: '#21262d' }, title: { display: true, text: 'Year' } }
       }
     }
   });
